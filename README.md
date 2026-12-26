@@ -1,3 +1,15 @@
+> **선행 연구 안내 (2026-12-26 추가).** x + 5y = z 의 4색 Rado 수 2001 은 이 저장소보다 먼저
+> Takumi Ichikawa 가 발표했습니다 ("Four-colour Rado numbers of a(x - y) = bz: seven values with
+> checked proofs", v2 2026-11-04, Zenodo doi:10.5281/zenodo.23933854, GitHub IchiTaku326/rado-ab).
+> 그쪽의 x - y = 5z 는 (X, Y, Z) = (z, x, y) 로 바꾸면 x + 5y = z 와 같은 문제입니다.
+>
+> 이 저장소는 그 결과를 모르고 진행한 독립 계산이며, 값 2001 은 그쪽 결과와 겹칩니다.
+>
+> *Prior work.* The four-colour Rado number 2001 for x + 5y = z was published earlier by
+> Takumi Ichikawa (Zenodo, doi:10.5281/zenodo.23933854, v2 2026-11-04; GitHub IchiTaku326/rado-ab)
+> as R4 = 2001 for x - y = 5z, which is the same equation after (X, Y, Z) = (z, x, y).
+> This repository is an independent computation made without knowledge of that work.
+
 # x + 5y = z 의 4색 Rado 수는 2001
 
 계산과 문서 작성에 AI Assistant를 사용함. (2026-12-23)
